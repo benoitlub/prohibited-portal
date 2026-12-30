@@ -13,6 +13,8 @@ Ouvrir `dist/index.html` dans un navigateur, ou héberger le dossier `dist/` com
 
 ## Version en ligne
 
-https://prohibited-universe-2026.fairy-frog-8671.chatgpt.site
+Entrée publique GitHub Pages : https://benoitlub.github.io/prohibited-portal/
+
+Version ChatGPT Sites (accès selon les autorisations du site) : https://prohibited-universe-2026.fairy-frog-8671.chatgpt.site
 
 Les liens internes vers les projets renvoient aux pages jouables hébergées séparément.
